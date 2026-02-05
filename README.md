@@ -12,8 +12,9 @@ Jobkhozo is a web-based job portal that connects students with recruiters.
 - HTML
 - CSS
 - JavaScript
-- Node.js (if used)
-- MongoDB (if used)
+- React
+- Node.js 
+- MongoDB 
 
 ## Purpose
 Built to understand full-stack development and real-world application flow.
